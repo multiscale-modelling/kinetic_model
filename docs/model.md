@@ -103,6 +103,9 @@ does not hold (E8 > E10 violated). `simulate(check_network='warn'|'filter'|None)
 ## Other additions
 
 - `data/processed/diffusion_extrap_model.pkl`: diffusion surrogate used by `km_common.py`.
+  Fit by `scripts/fit_diffusion_surrogate.py` on `data/diffusion/diffusion_widom_fixed_cell_20261215.pkl` (Widom/TST
+  diffusion coefficients on the complete NU-1000 cell). The earlier fit on the defective cell (12 Zr, 8 O, 4 H missing)
+  is `data/processed/diffusion_extrap_model_defective_cell.pkl`.
 - `tests/test_consistency.py`: barriers > 0, pressure counted once, BEP fit, thermodynamic cycle,
   crowding shift, LDF conservation.
 - `scripts/run_tof.py`: turnover frequency scans (flow mode).
